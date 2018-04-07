@@ -6,17 +6,18 @@ pyhanlp完全兼容Windows，依然一句话安装：
 pip install pyhanlp
 ```
 
-如果安装失败，请按顺序确认如下事项：
+如果安装失败，请根据报错排查：
 
 ## Java
 
-HanLP主项目采用Java开发，所以需要Java运行环境。打开cmd，确认
+未安装Java时会报错：
 
 ```
-java -version
+jpype._jvmfinder.JVMNotFoundException: No JVM shared library file (jvm.dll) foun
+d. Try setting up the JAVA_HOME environment variable properly.
 ```
 
-若找不到java，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)。
+HanLP主项目采用Java开发，所以需要Java运行环境，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)。
 
 ## jpype1
 
@@ -28,11 +29,7 @@ error: Microsoft Visual C++ 14.0 is required. Get it with "Microsoft Visual
 C++ Build Tools": http://landinghub.visualstudio.com/visual-cpp-build-tools
 ```
 
-则推荐利用轻量级的Miniconda来下载编译好的jpype1。
-
-### Miniconda
-
-[Miniconda](https://conda.io/miniconda.html)是Python语言的开源发行版，提供更方便的包管理。安装时请勾选：
+则推荐利用轻量级的Miniconda来下载编译好的jpype1。[Miniconda](https://conda.io/miniconda.html)是Python语言的开源发行版，提供更方便的包管理。安装时请勾选：
 
 ![conda](http://wx3.sinaimg.cn/large/006Fmjmcly1fq4s6z5kaaj30gl0dnq44.jpg)
 
@@ -50,4 +47,5 @@ pip install pyhanlp
 ![cmd](http://wx2.sinaimg.cn/large/006Fmjmcly1fq4t3hwho0j30l70b5abo.jpg)
 
 
+如果发生了本页面没有收录的错误，请提交issue（注明报错信息、操作系统和Python版本），谢谢。
 
