@@ -8,17 +8,6 @@ pip install pyhanlp
 
 如果安装失败，请根据报错排查：
 
-## Java
-
-未安装Java时会报错：
-
-```
-jpype._jvmfinder.JVMNotFoundException: No JVM shared library file (jvm.dll) foun
-d. Try setting up the JAVA_HOME environment variable properly.
-```
-
-HanLP主项目采用Java开发，所以需要Java运行环境，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)。
-
 ## jpype1
 
 pyhanlp目前使用jpype1这个Python包来调用HanLP，如果遇到：
@@ -39,6 +28,17 @@ C++ Build Tools": http://landinghub.visualstudio.com/visual-cpp-build-tools
 conda install -c conda-forge jpype1
 pip install pyhanlp
 ```
+
+## Java
+
+未安装Java时会报错：
+
+```
+jpype._jvmfinder.JVMNotFoundException: No JVM shared library file (jvm.dll) foun
+d. Try setting up the JAVA_HOME environment variable properly.
+```
+
+HanLP主项目采用Java开发，所以需要Java运行环境，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)。
 
 ## 测试安装
 
