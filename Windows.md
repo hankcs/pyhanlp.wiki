@@ -1,0 +1,53 @@
+# Windows安装pyhanlp指南
+
+pyhanlp完全兼容Windows，依然一句话安装：
+
+```
+pip install pyhanlp
+```
+
+如果安装失败，请按顺序确认如下事项：
+
+## Java
+
+HanLP主项目采用Java开发，所以需要Java运行环境。打开cmd，确认
+
+```
+java -version
+```
+
+若找不到java，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)。
+
+## jpype1
+
+pyhanlp目前使用jpype1这个Python包来调用HanLP，如果遇到：
+
+```
+building '_jpype' extension
+error: Microsoft Visual C++ 14.0 is required. Get it with "Microsoft Visual
+C++ Build Tools": http://landinghub.visualstudio.com/visual-cpp-build-tools
+```
+
+则推荐利用轻量级的Miniconda来下载编译好的jpype1。
+
+### Miniconda
+
+[Miniconda](https://conda.io/miniconda.html)是Python语言的开源发行版，提供更方便的包管理。安装时请勾选：
+
+![conda](http://wx3.sinaimg.cn/large/006Fmjmcly1fq4s6z5kaaj30gl0dnq44.jpg)
+
+然后执行：
+
+```
+conda install -c conda-forge jpype1
+pip install pyhanlp
+```
+
+## 测试安装
+
+执行`hanlp`命令来验证安装。其它子命令也完全支持：
+
+![cmd](http://wx2.sinaimg.cn/large/006Fmjmcly1fq4t3hwho0j30l70b5abo.jpg)
+
+
+

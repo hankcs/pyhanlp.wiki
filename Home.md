@@ -1,1 +1,1 @@
-Welcome to the pyhanlp wiki!
+欢迎使用pyhanlp，一个致力于简化HanLP安装调用的Python包。
