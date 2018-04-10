@@ -40,6 +40,18 @@ d. Try setting up the JAVA_HOME environment variable properly.
 
 HanLP主项目采用Java开发，所以需要Java运行环境，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)。
 
+## cygwin
+
+请注意cygwin内部的路径都是虚拟的，外部JVM访问不到。如果你遇到类似:
+
+```
+raise _RUNTIMEEXCEPTION.PYEXC("Class %s not found" % name)
+jpype._jexception.RuntimeExceptionPyRaisable: java.lang.RuntimeException: Class 
+com.hankcs.hanlp.dictionary.CustomDictionary not found
+```
+
+请不要`export HANLP_JAR_PATH=/usr/...`，JVM访问不到这个路径；你的路径应该是Windows路径`export HANLP_JAR_PATH=C:/...`。同理，`hanlp.properties`中的root也必须是Windows路径。
+
 ## 测试安装
 
 执行`hanlp`命令来验证安装。其它子命令也完全支持：
