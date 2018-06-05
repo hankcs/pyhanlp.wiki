@@ -38,7 +38,7 @@ jpype._jvmfinder.JVMNotFoundException: No JVM shared library file (jvm.dll) foun
 d. Try setting up the JAVA_HOME environment variable properly.
 ```
 
-HanLP主项目采用Java开发，所以需要Java运行环境，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)。
+HanLP主项目采用Java开发，所以需要Java运行环境，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)。你需要保证JDK位数、操作系统位数和Python位数一致。pyhanlp在64位系统上通过了所有测试；在32位系统上可以运行但不做保证。
 
 ## cygwin
 
