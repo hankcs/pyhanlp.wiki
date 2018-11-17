@@ -29,6 +29,10 @@ conda install -c conda-forge jpype1
 pip install pyhanlp
 ```
 
+## 自定义词典c:/program读取错误
+
+请不要将Python安装到`c:/program files`，解决方案参考 https://github.com/hankcs/HanLP/issues/1025
+
 ## Java
 
 未安装Java时会报错：
