@@ -25,7 +25,7 @@ C++ Build Tools": http://landinghub.visualstudio.com/visual-cpp-build-tools
 然后执行：
 
 ```
-conda install -c conda-forge jpype1
+conda install -c conda-forge jpype1==0.7.0
 pip install pyhanlp
 ```
 
