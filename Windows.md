@@ -25,7 +25,7 @@ C++ Build Tools": http://landinghub.visualstudio.com/visual-cpp-build-tools
 然后执行：
 
 ```
-conda install -c conda-forge jpype1==0.7.0
+conda install -c conda-forge openjdk python=3.8 jpype1=0.7.0 -y
 pip install pyhanlp
 ```
 
@@ -42,7 +42,15 @@ jpype._jvmfinder.JVMNotFoundException: No JVM shared library file (jvm.dll) foun
 d. Try setting up the JAVA_HOME environment variable properly.
 ```
 
-HanLP主项目采用Java开发，所以需要Java运行环境，请安装[JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)。你需要保证JDK位数、操作系统位数和Python位数一致。pyhanlp在64位系统上通过了所有测试；在32位系统上可以运行但不做保证。
+HanLP主项目采用Java开发，所以需要Java运行环境。
+
+最简单保险的方法是利用conda安装：
+
+```shell
+conda install -c conda-forge openjdk python=3.8 jpype1=0.7.0 -y
+```
+
+自己安装的话，请下载[JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)。你需要保证JDK位数、操作系统位数和Python位数一致。pyhanlp在64位系统上通过了所有测试；在32位系统上可以运行但不做保证。你可能还需要设置`JAVA_HOME`环境变量，参考[教程](https://bbs.hankcs.com/t/hanlp-java/999)。
 
 ## cygwin
 
@@ -62,6 +70,7 @@ com.hankcs.hanlp.dictionary.CustomDictionary not found
 
 ![cmd](http://wx2.sinaimg.cn/large/006Fmjmcly1fq4t3hwho0j30l70b5abo.jpg)
 
-
 如果发生了本页面没有收录的错误，请提交issue（注明报错信息、操作系统和Python版本），谢谢。
+
+如果你仍然看不懂，也许[傻瓜虚拟机](https://od.hankcs.com/book/intro_nlp/%E5%82%BB%E7%93%9C%E8%99%9A%E6%8B%9F%E6%9C%BA/)更合适你？
 
